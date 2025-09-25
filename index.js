@@ -1,3 +1,4 @@
+// simon game js
 var gamePattern = [];
 var buttonColors = ["red", "blue", "green", "yellow"];
 
